@@ -1,3 +1,5 @@
+#100DaysOfCode 2nd of August 2020
+
 First official day of the challenge for me.
 
 I worked on my skeleton project, trying to build a MVVM architecture from scratch.
